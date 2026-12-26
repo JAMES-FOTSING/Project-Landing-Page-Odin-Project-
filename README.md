@@ -21,13 +21,6 @@ section, and a footer.
 
 The project is published with GitHub Pages.
 
-1. Open the repository's **Settings** tab.
-2. In the left sidebar, select **Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select the `main` branch and the `/ (root)` folder, then save.
-5. Visit the published page at:
+1. Visit the published page at:
 
    https://james-fotsing.github.io/Project-Landing-Page-Odin-Project-/
-
-GitHub Pages may take a few minutes to publish or update the site after a
-change is pushed to the selected branch.
